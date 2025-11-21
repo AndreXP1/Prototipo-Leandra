@@ -1,0 +1,611 @@
+/* 1. Importação das fontes */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700&display=swap');
+
+/* --- Estilos Base --- */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #0d0d0d;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- HEADER & FOOTER --- */
+header {
+    background: linear-gradient(135deg, #1f1f1f, #0a0a0a);
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+    color: gold;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+header p {
+    font-size: 1.4rem;
+    color: #ff6699;
+    margin-top: 15px;
+    font-weight: 300;
+}
+
+footer {
+    background: #000000;
+    color: #999;
+    text-align: center;
+    padding: 40px 15px;
+    border-top: 1px solid #333;
+}
+
+footer a {
+    color: gold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #ff6699;
+}
+
+.socials {
+    margin-top: 20px;
+}
+
+.socials a {
+    margin: 0 15px;
+    font-size: 1.8rem;
+    color: gold;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.socials a:hover {
+    color: #ff6699;
+    transform: scale(1.1);
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+
+/* ------------------- ESTILOS DO INDEX.HTML (Home) ------------------- */
+
+.hero {
+    background: url('https://images.pexels.com/photos/3775530/pexels-photo-3775530.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+    padding: 0 20px;
+    text-align: center;
+}
+
+.section {
+    padding: 80px 20px;
+    /* Corrigido: Restaura o padding lateral para o container da seção */
+    text-align: center;
+}
+
+.section h2 {
+    color: gold;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #ff6699;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+.grid {
+    display: grid;
+    /* CORREÇÃO: Volta para o layout de grade */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    /* CORREÇÃO: Permite quebra de linha automática */
+    gap: 30px;
+    max-width: 1200px;
+    /* Restaura a largura máxima original */
+    margin: auto;
+    /* Removidas propriedades de rolagem horizontal */
+}
+
+/* Card de Categoria (usado no index) */
+.card {
+    display: block;
+    height: 100%;
+    background: rgba(26, 26, 26, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    /* Removido min-width e flex-shrink */
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(255, 102, 153, 0.3);
+    border-color: gold;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card p {
+    padding: 20px 15px;
+    font-weight: 700;
+    color: #ff6699;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.about {
+    background: #1a1a1a;
+}
+
+.about p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    color: #ccc;
+    padding: 0 10px;
+}
+
+/* ------------------- ESTILOS DO CATEGORIA.HTML (Comum) ------------------- */
+
+.content-wrapper {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    font-size: 0.9rem;
+    color: #aaa;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.breadcrumb a {
+    color: gold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+    color: #ff6699;
+}
+
+.breadcrumb span {
+    margin: 0 8px;
+    color: #555;
+}
+
+/* Sidebar (Filtros) */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    align-self: flex-start;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar h3 {
+    color: gold;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group label {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s;
+}
+
+.filter-group label:hover {
+    color: #ff6699;
+}
+
+.filter-group input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #ff6699;
+}
+
+.filter-group select,
+.filter-group input[type="range"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background: #222;
+    color: #f0f0f0;
+    appearance: none;
+}
+
+.filter-group input[type="range"] {
+    padding: 0;
+    height: 10px;
+    cursor: grab;
+}
+
+
+/* Área de Produtos e Grid */
+.product-area {
+    flex-grow: 1;
+}
+
+.product-area h2 {
+    color: #ff6699;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Card de Produto */
+.product-card {
+    background: rgba(26, 26, 26, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(255, 102, 153, 0.3);
+}
+
+.product-card-image {
+    overflow: hidden;
+    height: 300px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card-content h3 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #f0f0f0;
+}
+
+.product-card-content p.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: gold;
+    margin-bottom: 15px;
+}
+
+.product-card-content button {
+    background: #ff6699;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.1s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-card-content button:hover {
+    background: #e91e63;
+    transform: translateY(-2px);
+}
+
+/* ------------------- ESTILOS DO PRODUTO.HTML (Detalhes) ------------------- */
+
+.product-details {
+    display: flex;
+    gap: 40px;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Galeria de Imagens */
+.image-gallery {
+    flex: 1;
+    min-width: 300px;
+}
+
+.main-image {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    /* Impede que miniaturas encolham */
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.thumbnail:hover,
+.thumbnail.active {
+    border-color: #ff6699;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Informações do Produto */
+.product-info {
+    flex: 1.2;
+}
+
+.product-info h1 {
+    font-size: 2.5rem;
+    color: gold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.1;
+}
+
+.product-info .price {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ff6699;
+    margin-bottom: 25px;
+}
+
+.product-info .description {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+/* Opções e Ações */
+.options h4 {
+    color: #f0f0f0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.option-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.option-buttons button {
+    background: #222;
+    color: #f0f0f0;
+    border: 1px solid #444;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 600;
+}
+
+.option-buttons button:hover,
+.option-buttons button.active {
+    background: #ff6699;
+    border-color: #ff6699;
+    color: #fff;
+}
+
+.add-to-cart {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.add-to-cart input[type="number"] {
+    width: 60px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #222;
+    color: #f0f0f0;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.add-to-cart button {
+    flex-grow: 1;
+    background: gold;
+    color: #0d0d0d;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.add-to-cart button:hover {
+    background: #ffc400;
+    transform: translateY(-1px);
+}
+
+.additional-info {
+    margin-top: 50px;
+    padding: 30px;
+    background: #1a1a1a;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.additional-info h2 {
+    color: #ff6699;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.additional-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.additional-info ul li {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.additional-info ul li i {
+    color: gold;
+    margin-right: 10px;
+}
+
+
+/* ------------------- RESPONSIVIDADE (Comum) ------------------- */
+@media (max-width: 900px) {
+
+    /* Layout de Categoria no Mobile */
+    .content-wrapper {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+        order: -1;
+    }
+
+    .product-area h2 {
+        text-align: center;
+    }
+
+    /* Layout de Produto no Mobile */
+    .product-details {
+        flex-direction: column;
+    }
+
+    .main-image {
+        height: 400px;
+    }
+
+    .product-info h1 {
+        font-size: 2rem;
+    }
+
+    .product-info .price {
+        font-size: 2.5rem;
+    }
+
+    .add-to-cart {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .add-to-cart input[type="number"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda Masculina | Leandra Adriely Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        xintegrity="sha512-pO2R+kXjWqZ3r3V1J5zD5e5a1J+9n4X4z0n6vWZ06uXJ1u6Nf0M7RzGfJc/3FZp5rXg3e6J2F4s0K9KgY0XUg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <header role="banner">
+        <h1>Leandra Adriely Store</h1>
+        <p>Estilo, atitude e conforto</p>
+    </header>
+
+    <main role="main">
+        <div class="content-wrapper">
+
+            <aside class="sidebar" role="complementary" aria-label="Filtros de Produtos">
+                <h3>Filtros</h3>
+
+                <div class="filter-group">
+                    <label for="sort-by">Ordenar por:</label>
+                    <select id="sort-by">
+                        <option value="relevance">Relevância</option>
+                        <option value="price-asc">Preço: Menor para Maior</option>
+                        <option value="price-desc">Preço: Maior para Menor</option>
+                        <option value="newest">Mais Recentes</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Tamanho</h4>
+                    <label><input type="checkbox" name="size" value="P"> P</label>
+                    <label><input type="checkbox" name="size" value="M"> M</label>
+                    <label><input type="checkbox" name="size" value="G"> G</label>
+                    <label><input type="checkbox" name="size" value="GG"> GG</label>
+                    <label><input type="checkbox" name="size" value="XG"> XG</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Cor</h4>
+                    <label><input type="checkbox" name="color" value="preto"> Preto</label>
+                    <label><input type="checkbox" name="color" value="cinza"> Cinza</label>
+                    <label><input type="checkbox" name="color" value="azul-marinho"> Azul Marinho</label>
+                    <label><input type="checkbox" name="color" value="branco"> Branco</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Preço</h4>
+                    <label for="price-range">Até R$250,00</label>
+                    <input type="range" id="price-range" min="10" max="700" value="250" style="width: 100%;">
+                </div>
+
+            </aside>
+
+            <section class="product-area" aria-labelledby="categoria-titulo">
+                <nav class="breadcrumb" aria-label="Navegação hierárquica">
+                    <a href="index.html">Home</a> <span>/</span>
+                    <span aria-current="page">Moda Masculina</span>
+                </nav>
+
+                <h2 id="categoria-titulo">Moda Masculina</h2>
+
+                <div class="product-grid">
+
+                    <a href="/produto/camiseta-basica-preta" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/1684989/pexels-photo-1684989.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Camiseta básica preta de algodão, ideal para uso diário.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Camiseta Básica Comfort</h3>
+                                <p class="price">R$ 59,90</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Camiseta Básica Comfort ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+                    <a href="/produto/calca-jeans-slim" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/10706216/pexels-photo-10706216.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Calça jeans masculina em corte slim, na cor azul escuro tradicional.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Calça Jeans Slim Fit</h3>
+                                <p class="price">R$ 189,90</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Calça Jeans Slim Fit ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+                    <a href="/produto/jaqueta-corta-vento" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/17652755/pexels-photo-17652755.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Jaqueta corta-vento preta, com zíper frontal e capuz, estilo esportivo.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Jaqueta Corta Vento Sport</h3>
+                                <p class="price">R$ 179,00</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Jaqueta Corta Vento Sport ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+                    <a href="/produto/camisa-social-branca" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/11059436/pexels-photo-11059436.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Camisa social branca de tecido Oxford, manga longa, para ocasiões formais.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Camisa Oxford Elegance</h3>
+                                <p class="price">R$ 139,90</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Camisa Oxford Elegance ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+                    <a href="/produto/bermuda-moletom" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/12318768/pexels-photo-12318768.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Bermuda de moletom na cor cinza, com bolsos laterais e cordão ajustável.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Bermuda Moletom Casual</h3>
+                                <p class="price">R$ 79,90</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Bermuda Moletom Casual ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+                    <a href="/produto/sueter-trico" class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.pexels.com/photos/6324905/pexels-photo-6324905.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Suéter de tricô azul marinho de gola redonda, ideal para o inverno.">
+                        </div>
+                        <div class="product-card-content">
+                            <div>
+                                <h3>Suéter Tricô Inverno</h3>
+                                <p class="price">R$ 149,90</p>
+                            </div>
+                            <button role="button" aria-label="Adicionar Suéter Tricô Inverno ao carrinho">Comprar
+                                Agora</button>
+                        </div>
+                    </a>
+
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="socials">
+            <a href="https://wa.me/556492782597" target="_blank" rel="noopener noreferrer"
+                title="Siga a Leandra Adriely Store no Instagram">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/leandraadriely" target="_blank" rel="noopener noreferrer"
+                title="Siga a Leandra Adriely Store no Instagram">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+        </div>
+        <p>© 2025 - Leandra Adriely Store. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
